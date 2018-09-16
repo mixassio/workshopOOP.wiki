@@ -40,3 +40,6 @@ https://habr.com/post/189094/
 
 https://softwareengineering.stackexchange.com/questions/15269/why-are-side-effects-considered-evil-in-functional-programming
 
+
+node js di container
+https://habr.com/post/306276/
